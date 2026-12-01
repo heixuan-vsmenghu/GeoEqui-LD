@@ -1,6 +1,6 @@
 # 历史导航
 
-当前看[模型主表](../reports/model_comparison_20261006/RESULTS.md)。旧文档标注为历史，避免旧“当前”状态误导。
+最新研究见[12 月 1 日单模型进展](../reports/progress_20261201/REPORT.md)。[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留当时的模型、数据划分和评价口径。
 
 | 内容 | 保留入口 |
 |---|---|

@@ -1,5 +1,11 @@
 # 阶段查阅导航
 
+## 2026-12-01 单模型胎头定位与进展角
+
+[三页研究报告](../reports/progress_20261201/REPORT.pdf) · [在线正文](../reports/progress_20261201/REPORT.md) · [完整对照与关键实验](../reports/progress_20261201/COMPARISONS.md)
+
+报告先比较同一单 Geo 与旧医生组的各方法，再检验训练视频覆盖和教师监督的作用。末页列出独立三点、独立角度各能回答的问题及持有方可完成的验证。
+
 ## 2026-11-22 胎头定位与产程进展角
 
 [两页 PDF](../reports/progress_20261122/REPORT.pdf) · [三日进展正文](../reports/progress_20261122/REPORT.md) · [开发 100 张完整对照表](../reports/progress_20261122/COMPARISONS.md)
