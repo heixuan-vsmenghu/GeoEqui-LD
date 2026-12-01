@@ -2,9 +2,13 @@
 
 产时超声三关键点（PSR、PSL、FH）定位与产程进展角（AoP）研究。
 
-## 本周期研究进展
+## 当前研究
 
-[12 月 1 日单模型研究报告（PDF）](reports/progress_20261201/REPORT.pdf) · [在线正文](reports/progress_20261201/REPORT.md) · [同组五项对照与方法来源](reports/progress_20261201/COMPARISONS.md)
+后续比较从未接受外部分割模型监督的 Geo 出发，考察人工胎头轮廓能否改善 Geo 自身的三点定位。这个比较尚无新成绩。
+
+### 12 月 1 日分割教师辅助训练记录
+
+[分割教师辅助训练报告（PDF）](reports/progress_20261201/REPORT.pdf) · [在线正文](reports/progress_20261201/REPORT.md) · [同组五项对照与方法来源](reports/progress_20261201/COMPARISONS.md)
 
 训练时，UCD_Med 从部分无标注训练图像中提供胎头轮廓，用于修正 Geo 的训练目标。第 14,000 步的 Geo 再用 IUGC 2024 的 16 段视频、32 帧随附三点微调 64 步。新图的三个点和进展角均由 Geo 独立预测。[模型的训练与取点](reports/progress_20261201/COMPARISONS.md#当前单-geo-的训练过程)
 

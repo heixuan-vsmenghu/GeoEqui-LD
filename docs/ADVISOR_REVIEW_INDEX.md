@@ -1,6 +1,6 @@
 # 阶段查阅导航
 
-## 2026-12-01 单模型胎头定位与进展角
+## 2026-12-01 分割教师辅助训练下的胎头定位与进展角
 
 [三页研究报告](../reports/progress_20261201/REPORT.pdf) · [在线正文](../reports/progress_20261201/REPORT.md) · [完整对照与关键实验](../reports/progress_20261201/COMPARISONS.md)
 
