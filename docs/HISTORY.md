@@ -1,6 +1,6 @@
 # 历史导航
 
-最新研究见[12 月 1 日单模型进展](../reports/progress_20261201/REPORT.md)。[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留当时的模型、数据划分和评价口径。
+最新研究见 [12 月 6 日原生 Geo 报告](../reports/progress_20261206/REPORT.md)及 [PDF](../reports/progress_20261206/REPORT.pdf)。[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
 
 | 内容 | 保留入口 |
 |---|---|

@@ -1,5 +1,9 @@
 # 阶段查阅导航
 
+## 2026-12-06 原生 Geo 的三点定位与胎头监督
+
+开发图上，两个 Geo 起点分别与两版 STLD 对照，原位有 40/40 项平均误差较低，右移 1 像素后有 39/40 项较低。另在 34 张留出图上，与同起点的原混合训练相比，条件式监督使第一起点的胎头误差下降，第二起点在两种画面下均未重现这一改善。[在线正文](../reports/progress_20261206/REPORT.md) · [PDF](../reports/progress_20261206/REPORT.pdf)
+
 ## 2026-12-01 分割教师辅助训练下的胎头定位与进展角
 
 [三页研究报告](../reports/progress_20261201/REPORT.pdf) · [在线正文](../reports/progress_20261201/REPORT.md) · [完整对照与关键实验](../reports/progress_20261201/COMPARISONS.md)
