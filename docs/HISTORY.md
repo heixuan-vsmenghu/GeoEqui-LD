@@ -1,6 +1,12 @@
 # 历史导航
 
-最新研究见 [11 月 23 日至 12 月 6 日两周进展](../reports/progress_20261206/REPORT.md)及[四页 PDF](../reports/progress_20261206/REPORT.pdf)。[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
+最新研究见 [11 月 23 日至 12 月 6 日两周进展](../reports/progress_20261206/REPORT.md)及[研究报告 PDF](../reports/progress_20261206/REPORT.pdf)。[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
+
+## 2026-12-06 补齐同图方法比较
+
+原报告未列齐已有基线在预定 55 图上的同图结果。本次按既有冻结坐标重新计算，补齐 11 种方法、15 个模型配置，未新增模型推理或训练。55 张原图上两个 Geo 的五项均值均优于两次 STLD、两次 PIPNet-GSSL，以及 TinyUSFM、TransUNet + USFM、MoCo、热图 U-Net、Mean Teacher 和 FixMatch。Noisy Student 官方双学生在左耻骨、胎头、三点平均和进展角四项上优于两个 Geo，Geo 的右耻骨误差较低。此前的 40/40 和 39/40 项分别是原位与右移图上对 STLD 的比较。[修订后的同图表](../reports/progress_20261206/COMPARISONS.md) · [更正前的固定版本](https://github.com/heixuan-vsmenghu/GeoEqui-LD/tree/64b49c3710f7373dd6067f260735e28bd3c64cae/reports/progress_20261206)
+
+本期保留单改胎头距离读出在医生 100 图上平均减少 5.76 像素、在视频组未重现的结果。34 图训练对照的角度误差两次都下降，胎头误差一降一升。表中使用“独立训练”说明各次训练，Geo 的原始种子为 2026110101、2026110102，STLD 和 PIPNet-GSSL 为 2026101801、2026101901。Geo 的完整训练历史和计算条件有差别，现有比较尚不能将结果差异全部归于随机种子。
 
 | 内容 | 保留入口 |
 |---|---|
