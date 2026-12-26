@@ -1,6 +1,10 @@
 # 历史导航
 
-最新研究见 [11 月 23 日至 12 月 6 日两周进展](../reports/progress_20261206/REPORT.md)及[研究报告 PDF](../reports/progress_20261206/REPORT.pdf)。[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
+最新研究见 [12 月 7 日至 26 日进展](../reports/progress_20261226/REPORT.md)及[研究报告 PDF](../reports/progress_20261226/REPORT.pdf)。[12 月 6 日报告](../reports/progress_20261206/REPORT.md)、[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
+
+## 2026-12-26 更新三点定位研究和稳定性核算
+
+在相同开发图上补充重新拟合校正后的完整方案与跨视野单网的结果。固定 55 张与另外 45 张分别核算，保留训练图重合排查、训练侧改善未迁移的结果以及 [13 个外部配置的比较口径](../reports/progress_20261226/COMPARISONS.md)。未更改正式测试成绩。
 
 ## 2026-12-06 补齐同图方法比较
 
