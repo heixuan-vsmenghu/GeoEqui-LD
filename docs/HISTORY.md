@@ -1,6 +1,10 @@
 # 历史导航
 
-最新研究见 [12 月 7 日至 26 日进展](../reports/progress_20261226/REPORT.md)及[研究报告 PDF](../reports/progress_20261226/REPORT.pdf)。[12 月 6 日报告](../reports/progress_20261206/REPORT.md)、[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
+最新研究见 [12 月 7 日至 27 日进展](../reports/progress_20261227/REPORT.md)及[研究报告 PDF](../reports/progress_20261227/REPORT.pdf)。[12 月 6 日报告](../reports/progress_20261206/REPORT.md)、[12 月 1 日的分割教师辅助训练报告](../reports/progress_20261201/REPORT.md)和[10 月 6 日模型主表](../reports/model_comparison_20261006/RESULTS.md)保留各自的模型、数据划分和评价口径。
+
+## 2026-12-27 复核三点定位和进展角的稳定性
+
+12 月 27 日新增的是训练集五折留组验证。多视野融合与二维校正在三种内部参照下有 18/20 项领先，指定 14 项有 12 项达标。重抽时，胎头定位和进展角难以同时保持优势。该方案尚未在开发集验证。 [比较附表](../reports/progress_20261227/COMPARISONS.md) · [12 月 26 日版本](../reports/progress_20261226/REPORT.md)
 
 ## 2026-12-26 更新三点定位研究和稳定性核算
 

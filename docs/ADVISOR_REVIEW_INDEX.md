@@ -1,5 +1,11 @@
 # 阶段查阅导航
 
+## 2026-12-27　12 月 7 日至 27 日的三点定位与进展角研究
+
+[四页报告 PDF](../reports/progress_20261227/REPORT.pdf) · [在线正文](../reports/progress_20261227/REPORT.md) · [同图核算与资料出处](../reports/progress_20261227/COMPARISONS.md)
+
+第 1、2 页列出 11 种方法在相同开发图上的误差，并把固定 55 张与另外 45 张分开。第 3 页说明左点校正为什么仍需验证。第 4 页给出新增训练对照、胎头定位对整体稳定性的限制和投稿前待讨论的问题。
+
 ## 2026-12-07 至 2026-12-26　三点定位的改善和跨批差距
 
 [报告 PDF](../reports/progress_20261226/REPORT.pdf) · [在线阅读](../reports/progress_20261226/REPORT.md) · [比较附表与出处](../reports/progress_20261226/COMPARISONS.md)
